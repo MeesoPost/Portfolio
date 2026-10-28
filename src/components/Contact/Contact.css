@@ -21,7 +21,7 @@
   display: block;
   margin-bottom: 0.5rem;
   font-weight: 500;
-  color: #fff;
+  color: var(--mees-color-text);
 }
 
 .form-input,
@@ -70,29 +70,29 @@
 .contact-article {
   padding: 10px;
   margin-inline-start: 416px;
-  color: #fff;
-  background-color: rgb(255 255 255 / 20%);
+  color: var(--mees-color-text);
+  background-color: color-mix(in srgb, var(--mees-color-text) 20%, transparent);
 }
 
 /* Retro Input Styles */
 .retro-input {
   transition: all 0.2s ease-in-out;
-  box-shadow: 2px 2px 0 #fff;
-  border: 2px solid #fff;
+  box-shadow: 2px 2px 0 var(--mees-color-text);
+  border: 2px solid var(--mees-color-text);
   background-color: transparent;
   width: 328px;
-  color: #fff;
+  color: var(--mees-color-text);
 }
 
 .retro-input:focus {
   transform: translate(-2px, -2px);
-  box-shadow: 4px 4px 0 #fff;
+  box-shadow: 4px 4px 0 var(--mees-color-text);
   outline: none;
-  background-color: rgb(255 255 255 / 10%);
+  background-color: color-mix(in srgb, var(--mees-color-text) 10%, transparent);
 }
 
 .retro-input:disabled {
-  background-color: rgb(255 255 255 / 10%);
+  background-color: color-mix(in srgb, var(--mees-color-text) 10%, transparent);
   cursor: not-allowed;
   opacity: 0.5;
 }
@@ -110,26 +110,26 @@
 /* Retro Button Styles */
 .retro-button {
   transition: all 0.2s ease-in-out;
-  box-shadow: 2px 2px 0 #fff;
-  border: 2px solid #fff;
+  box-shadow: 2px 2px 0 var(--mees-color-text);
+  border: 2px solid var(--mees-color-text);
   background-color: #ffeb3b;
   color: #000;
 }
 
 .retro-button:disabled {
-  background-color: rgb(255 255 255 / 10%);
+  background-color: color-mix(in srgb, var(--mees-color-text) 10%, transparent);
   cursor: not-allowed;
   opacity: 0.5;
 }
 
 .retro-button:hover:not(:disabled) {
   transform: translate(-2px, -2px);
-  box-shadow: 4px 4px 0 #fff;
+  box-shadow: 4px 4px 0 var(--mees-color-text);
 }
 
 .retro-button:active:not(:disabled) {
   transform: translate(0, 0);
-  box-shadow: 2px 2px 0 #fff;
+  box-shadow: 2px 2px 0 var(--mees-color-text);
 }
 
 /* Status Messages */
@@ -154,22 +154,22 @@
 /* Form Validation */
 .retro-textarea {
   transition: all 0.2s ease-in-out;
-  box-shadow: 2px 2px 0 #fff;
-  border: 2px solid #fff;
+  box-shadow: 2px 2px 0 var(--mees-color-text);
+  border: 2px solid var(--mees-color-text);
   background-color: transparent;
   width: 400px;
-  color: #fff;
+  color: var(--mees-color-text);
 }
 
 .retro-textarea:focus {
   transform: translate(-2px, -2px);
-  box-shadow: 4px 4px 0 #fff;
+  box-shadow: 4px 4px 0 var(--mees-color-text);
   outline: none;
-  background-color: rgb(255 255 255 / 10%);
+  background-color: color-mix(in srgb, var(--mees-color-text) 10%, transparent);
 }
 
 .retro-textarea:disabled {
-  background-color: rgb(255 255 255 / 10%);
+  background-color: color-mix(in srgb, var(--mees-color-text) 10%, transparent);
   cursor: not-allowed;
   opacity: 0.5;
 }
@@ -218,7 +218,7 @@
 /* Placeholder and Selection Styles */
 .retro-input::placeholder,
 .retro-textarea::placeholder {
-  color: rgb(255 255 255 / 50%);
+  color: color-mix(in srgb, var(--mees-color-text) 50%, transparent);
 }
 
 .retro-input::selection,

@@ -8,6 +8,7 @@ import storybook from 'eslint-plugin-storybook';
 export default [
   js.configs.recommended,
   {
+    files: ['**/*.{ts,tsx}'],
     ignores: [
       // 3rd party files
       'node_modules/**',
@@ -44,6 +45,8 @@ export default [
       storybook: storybook,
     },
     rules: {
+      // TypeScript controleert dit zelf (tsc)
+      'no-undef': 'off',
       'react-refresh/only-export-components': ['warn', { allowConstantExport: true }],
       ...typescript.configs.recommended.rules,
       ...reactHooks.configs.recommended.rules,

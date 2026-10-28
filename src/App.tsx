@@ -47,7 +47,6 @@ const Home = () => (
         imageSrc={voorbeeld}
         imageAlt={'Gemeente Voorbeeld website preview'}
         tags={['Next.js', 'typescript', 'NL Design System', 'Utrecht Components']}
-        githubUrl={'https://github.com/frameless/gemeentevoorbeeld.nl'}
         sources={[
           {
             name: 'Gemeente Voorbeeld',

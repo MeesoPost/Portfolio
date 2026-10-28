@@ -1,6 +1,6 @@
 // src/types/custom.d.ts
 declare module '*.svg' {
-  import React = require('react');
-  const ReactComponent: React.FunctionComponent<React.SVGProps<SVGSVGElement>>;
+  import type { FunctionComponent, SVGProps } from 'react';
+  const ReactComponent: FunctionComponent<SVGProps<SVGSVGElement>>;
   export default ReactComponent;
 }

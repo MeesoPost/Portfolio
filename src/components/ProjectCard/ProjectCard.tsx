@@ -1,5 +1,5 @@
 import { Article, Heading3, Link, Paragraph, StatusBadge } from '@utrecht/component-library-react';
-import { Github, ExternalLink, FileCode } from 'lucide-react';
+import { ExternalLink, FileCode } from 'lucide-react';
 import React from 'react';
 import './ProjectCard.css';
 
@@ -15,7 +15,6 @@ interface ProjectCardProps {
   imageSrc: string;
   imageAlt: string;
   tags: string[];
-  githubUrl?: string;
   demoUrl?: string;
   sources?: Source[];
   showPreviewLabel?: boolean; // New optional prop
@@ -27,7 +26,6 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
   description,
 
   tags,
-  githubUrl,
   demoUrl,
   sources,
 }) => {
@@ -50,17 +48,6 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
         </div>
 
         <div className="ProjectCard-links">
-          {githubUrl && (
-            <Link
-              href={githubUrl}
-              className="ProjectCard-link"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Github size={20} strokeWidth={1.5} />
-              GitHub
-            </Link>
-          )}
           {demoUrl && (
             <Link
               href={demoUrl}

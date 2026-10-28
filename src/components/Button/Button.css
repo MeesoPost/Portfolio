@@ -9,7 +9,7 @@
   /* Position and dimensions */
   position: relative;
   top: -8px;
-  margin: 0 0 20px 0;
+  margin: 0 0 20px;
   overflow: hidden;
 
   /* Appearance */
@@ -18,7 +18,7 @@
   background: #c3c2c0;
   box-shadow:
     0 8px 0 0 #8d8a86,
-    0 8px 8px 0 rgba(0, 0, 0, 0.4);
+    0 8px 8px 0 rgb(0 0 0 / 40%);
 
   /* Remove smooth transitions */
   transition: none;
@@ -31,13 +31,13 @@
     top: -4px;
     box-shadow:
       0 4px 0 0 #8d8a86,
-      0 4px 4px 0 rgba(0, 0, 0, 0.4);
+      0 4px 4px 0 rgb(0 0 0 / 40%);
   }
 }
 
 /* Active/Pressed state */
 .utrecht-button:active {
-  top: 0px;
+  top: 0;
   box-shadow: 0 0 0 0 #8d8a86;
 }
 
@@ -53,7 +53,7 @@
 /* Touch device specific behavior */
 @media (any-pointer: coarse) {
   .utrecht-button:active {
-    top: 0px;
+    top: 0;
     box-shadow: 0 0 0 0 #8d8a86;
   }
 }
